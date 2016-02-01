@@ -1,11 +1,11 @@
-## **Getting started**  
+# **Getting started**  
 The WorldControlManager gives you access to my handler class and some custom events.  
 To use this api do the following:
 * Add the jar for this plugin to your build path.
 * Add WorldManagement as a dependices in your plugin.yml
 * Then obtain the api/handler class like below.  
 
-## **API Class/Handler Classes:**  
+# **API Class/Handler Classes:**  
 `WorldControlHandler api = new WorldControlHandler();`      
 `WorldInfo info = new WorldInfo(world);`  
 `WorldData data = new WorldData(world);`  
@@ -42,7 +42,7 @@ To use this api do the following:
 * `player` - The player's inventory you are trying to set.
 * `mode` - The spefic gamemode inventory (Will still work if mode is null)
 
-## **Events**
+# **Events**
 ### WorldControlPortalEvent:
 This event is called when a player enters a wcm portal.
 Methods 
